@@ -1,26 +1,46 @@
-# STM32CubeIDE specific files and folders
-Debug/
-Release/
-.settings/
-.mxproject
-*.ioc.old
+# ==========================================
+# STM32 & C/C++ Embedded Project .gitignore
+# ==========================================
 
-# Compiled binaries and object files
+# --- Build Artifacts & Compiled Files ---
+[Dd]ebug/
+[Rr]elease/
+*.o
 *.elf
 *.bin
 *.hex
 *.map
-*.o
 *.su
 *.d
 *.list
+*.bc
+*.size
+*.a
+*.so
 
-# Build artifacts in subdirectories
-Core/Src/*.o
-Core/Src/*.d
-Core/Src/*.su
-
-# IDE metadata files
-.classpath
+# --- IDE Metadata & Configuration (Eclipse/CubeIDE) ---
+.settings/
 .project
 .cproject
+.classpath
+.mxproject
+*.launch
+*.history
+.metadata/
+
+# --- Temporary & Log Files ---
+*.bak
+*.tmp
+*.log
+*.pbi
+*.pbd
+*.browse
+*.swp
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+
+# --- STM32CubeMX Specific ---
+*.ioc.old
+# Not: .ioc dosyasi ASLA ignore edilmez, projenin kalbidir.
